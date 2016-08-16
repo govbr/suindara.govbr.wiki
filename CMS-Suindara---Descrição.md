@@ -1,5 +1,3 @@
-# CMS Suindara
-
 Um Sistema de Gerenciamento de Conteúdo (em inglês - Content Management System – CMS) é uma ferramenta que permite integrar e automatizar todos os processos relacionados à criação, catalogação, indexação, personalização, controle de acessos e disponibilização de conteúdos em portais web. Estas informações podem ser aquelas que estão estruturadas nos bancos de dados da organização, mas também são aquelas não ou semiestruturadas, não se limitando apenas a textos HTML, bem como áudio, vídeo, e-mails e documentos diversos (formulários, processos, propostas, atividades diárias).
 
 Atualmente é comum a utilização de gerenciadores de conteúdo em sites, blogs e portais, porém a maioria deles não é acessível. Já́ os que dizem ser, na verdade são parcialmente acessíveis pois, na maioria das vezes, apenas geram conteúdo da maneira correta, não sendo eles próprios acessíveis.
